@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#03213D">
+	<meta name="description" content="لوحة إدارة موقع مدار تك">
+	<title>لوحة التحكم | مدار تك</title>
+
+	<link rel="preconnect" href="https://cdn.jsdelivr.net">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+	<div class="app-shell">
+		<aside class="sidebar" aria-label="القائمة الرئيسية">
+			<a class="brand" href="../index.html" aria-label="مدار تك، الصفحة الرئيسية">
+				<img src="../images/logo.png" alt="شعار مدار تك">
+				<span class="brand-name">مدار تك<span>لوحة إدارة الموقع</span></span>
+			</a>
+			<span class="side-label">القائمة الرئيسية</span>
+			<nav class="side-nav">
+				<a class="side-link active" href="#overview"><i class="fa-solid fa-grid-2" aria-hidden="true"></i>نظرة عامة</a>
+				<a class="side-link" href="#homeContent"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>محتوى الواجهة</a>
+				<a class="side-link" href="#programs"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>البرامج التدريبية</a>
+				<a class="side-link" href="#services"><i class="fa-solid fa-layer-group" aria-hidden="true"></i>الخدمات</a>
+				<a class="side-link" href="#customSections"><i class="fa-solid fa-square-plus" aria-hidden="true"></i>أقسام مخصصة</a>
+				<a class="side-link" href="#messages"><i class="fa-regular fa-envelope" aria-hidden="true"></i>الرسائل <span class="badge rounded-pill text-bg-warning me-auto">4</span></a>
+			</nav>
+			<span class="side-label">إدارة الموقع</span>
+			<nav class="side-nav">
+				<a class="side-link" href="#settings"><i class="fa-solid fa-sliders" aria-hidden="true"></i>إعدادات الموقع</a>
+			</nav>
+			<div class="sidebar-bottom">
+				<a class="side-link site-link" href="../index.html"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>العودة للموقع الرئيسي</a>
+			</div>
+		</aside>
+
+		<div class="main-area">
+			<header class="topbar">
+				<div class="d-flex align-items-center gap-3">
+					<button class="icon-button mobile-menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileSidebar" aria-controls="mobileSidebar" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
+					<div><div class="page-kicker">مدار تك / الإدارة</div><h1 class="page-heading">لوحة التحكم</h1></div>
+				</div>
+				<div class="topbar-tools">
+					<label class="search-box" aria-label="البحث في البرامج">
+						<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+						<input id="programSearch" class="form-control" type="search" placeholder="ابحث عن برنامج...">
+					</label>
+					<button class="icon-button" type="button" aria-label="الإشعارات"><i class="fa-regular fa-bell"></i><span class="notification-dot"></span></button>
+					<button class="profile-button" type="button" aria-label="حساب مدير النظام">
+						<span class="profile-avatar"><i class="fa-solid fa-user-tie"></i></span>
+						<span class="profile-copy"><strong>مدير النظام</strong><small>مسؤول الموقع</small></span>
+						<i class="fa-solid fa-chevron-down small text-secondary" aria-hidden="true"></i>
+					</button>
+				</div>
+			</header>
+
+			<main class="content">
+				<section id="overview" class="welcome-row">
+					<div><h2>مرحباً بك في مدار تك</h2><p>إليك ملخص أداء الموقع ونشاطه اليوم.</p></div>
+					<a class="btn btn-lime" href="#program-form"><i class="fa-solid fa-plus ms-2" aria-hidden="true"></i>إضافة برنامج</a>
+				</section>
+
+				<section class="metric-grid" aria-label="إحصائيات الموقع">
+					<article class="metric"><div class="metric-top"><span>البرامج التدريبية</span><span class="metric-icon"><i class="fa-solid fa-graduation-cap"></i></span></div><div class="metric-value" id="programCount" data-count-target="12">12</div><div class="metric-note"><span class="up"><i class="fa-solid fa-arrow-up"></i> 2</span> برامج جديدة هذا الشهر</div></article>
+					<article class="metric"><div class="metric-top"><span>زيارات الموقع</span><span class="metric-icon"><i class="fa-solid fa-chart-line"></i></span></div><div class="metric-value" data-count-target="3450">3,450</div><div class="metric-note"><span class="up"><i class="fa-solid fa-arrow-up"></i> 12%</span> مقارنة بالشهر الماضي</div></article>
+					<article class="metric"><div class="metric-top"><span>الرسائل الجديدة</span><span class="metric-icon"><i class="fa-regular fa-envelope"></i></span></div><div class="metric-value" data-count-target="4">4</div><div class="metric-note">من أصل 28 رسالة هذا الشهر</div></article>
+					<article class="metric"><div class="metric-top"><span>طلبات التسجيل</span><span class="metric-icon"><i class="fa-solid fa-user-plus"></i></span></div><div class="metric-value" data-count-target="18">18</div><div class="metric-note"><span class="up">6 طلبات</span> بانتظار المراجعة</div></article>
+				</section>
+
+				<section id="homeContent" class="section-block">
+					<div class="section-heading"><div><h2>محتوى الصفحة الرئيسية</h2><p>تعديل نص الواجهة والنبذة والأزرار الرئيسية.</p></div><a class="btn btn-outline-secondary btn-sm" href="../index.html">معاينة الصفحة</a></div>
+					<form id="homeContentForm" class="panel panel-body">
+						<div class="row g-3">
+							<div class="col-md-8"><label class="form-label" for="heroTitle">عنوان الواجهة الرئيسية</label><input class="form-control" id="heroTitle" required></div>
+							<div class="col-md-4"><label class="form-label" for="heroHighlight">العبارة المميزة باللون الأخضر</label><input class="form-control" id="heroHighlight" required></div>
+							<div class="col-12"><label class="form-label" for="heroDescription">نبذة الواجهة الرئيسية</label><textarea class="form-control" id="heroDescription" rows="3" required></textarea></div>
+							<div class="col-12"><label class="form-label" for="aboutDescription">النبذة التعريفية</label><textarea class="form-control" id="aboutDescription" rows="3" required></textarea></div>
+							<div class="col-md-6"><label class="form-label" for="primaryButtonText">نص الزر الأول</label><input class="form-control" id="primaryButtonText" required></div>
+							<div class="col-md-6"><label class="form-label" for="primaryButtonHref">رابط الزر الأول</label><input class="form-control" id="primaryButtonHref" required placeholder="#services"></div>
+							<div class="col-md-6"><label class="form-label" for="secondaryButtonText">نص الزر الثاني</label><input class="form-control" id="secondaryButtonText" required></div>
+							<div class="col-md-6"><label class="form-label" for="secondaryButtonHref">رابط الزر الثاني</label><input class="form-control" id="secondaryButtonHref" required placeholder="#contact"></div>
+							<div class="col-12"><button class="btn btn-oxford" type="submit"><i class="fa-solid fa-floppy-disk ms-2"></i>حفظ محتوى الواجهة</button></div>
+						</div>
+					</form>
+				</section>
+
+				<section class="overview-grid" aria-label="ملخص النشاط">
+					<article class="panel">
+						<div class="panel-header"><div><h3>زيارات الموقع</h3><small class="text-secondary">نظرة على آخر 7 أيام</small></div><span class="badge rounded-pill text-bg-light">هذا الأسبوع</span></div>
+						<div class="panel-body">
+							<div class="chart-wrap" role="img" aria-label="مخطط زيارات الموقع خلال الأسبوع: السبت 35، الأحد 48، الاثنين 42، الثلاثاء 68، الأربعاء 54، الخميس 82، الجمعة 63">
+								<div class="chart-column"><span class="chart-bar" style="height:35%"></span><span>السبت</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:48%"></span><span>الأحد</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:42%"></span><span>الاثنين</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:68%"></span><span>الثلاثاء</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:54%"></span><span>الأربعاء</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:82%"></span><span>الخميس</span></div>
+								<div class="chart-column"><span class="chart-bar" style="height:63%"></span><span>الجمعة</span></div>
+							</div>
+							<div class="chart-legend"><span class="legend-dot"></span>زيارات الصفحات</div>
+						</div>
+					</article>
+					<article class="panel">
+						<div class="panel-header"><h3>آخر النشاطات</h3><a class="small text-decoration-none" href="#messages">عرض الرسائل</a></div>
+						<div class="panel-body activity-list">
+							<div class="activity-item"><span class="activity-icon"><i class="fa-solid fa-user-plus"></i></span><div><strong>طلب تسجيل جديد</strong><small>سارة أحمد · قبل 12 دقيقة</small></div></div>
+							<div class="activity-item"><span class="activity-icon"><i class="fa-solid fa-graduation-cap"></i></span><div><strong>تم تحديث برنامج تدريبي</strong><small>تطوير واجهات المواقع · قبل ساعة</small></div></div>
+							<div class="activity-item"><span class="activity-icon"><i class="fa-regular fa-envelope"></i></span><div><strong>رسالة تواصل جديدة</strong><small>محمد خالد · قبل 3 ساعات</small></div></div>
+							<div class="activity-item"><span class="activity-icon"><i class="fa-solid fa-eye"></i></span><div><strong>نشاط الزيارات مرتفع</strong><small>زيادة 12% هذا الأسبوع</small></div></div>
+						</div>
+					</article>
+				</section>
+
+				<section id="programs" class="section-block">
+					<div class="section-heading"><div><h2>البرامج التدريبية</h2><p>إدارة البرامج المعروضة على الموقع.</p></div><button class="btn btn-oxford btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#programFormPanel" aria-expanded="false" aria-controls="programFormPanel"><i class="fa-solid fa-plus ms-1" aria-hidden="true"></i>برنامج جديد</button></div>
+					<div class="collapse mb-3" id="programFormPanel">
+						<div class="panel" id="program-form">
+							<div class="panel-header"><h3 id="programFormTitle">إضافة برنامج تدريبي</h3><button class="action-btn" type="button" data-bs-toggle="collapse" data-bs-target="#programFormPanel" aria-label="إغلاق النموذج"><i class="fa-solid fa-xmark"></i></button></div>
+							<form id="programForm" class="panel-body">
+								<input id="editingRow" type="hidden">
+								<div class="row g-3">
+									<div class="col-md-6"><label class="form-label" for="programName">اسم البرنامج</label><input class="form-control" id="programName" required placeholder="مثال: تطوير واجهات المواقع"></div>
+									<div class="col-md-6"><label class="form-label" for="programCategory">تصنيف البرنامج</label><input class="form-control" id="programCategory" required placeholder="مثال: برنامج تقني"></div>
+									<div class="col-md-6"><label class="form-label" for="programAudience">الفئة المستهدفة</label><input class="form-control" id="programAudience" required placeholder="مثال: الطلاب والخريجون"></div>
+									<div class="col-md-6"><label class="form-label" for="programDate">تاريخ البدء</label><input class="form-control" id="programDate" type="date" required></div>
+									<div class="col-md-6"><label class="form-label" for="programStatus">الحالة</label><select class="form-select" id="programStatus"><option value="active">متاح للتسجيل</option><option value="soon">قريباً</option><option value="closed">مغلق</option></select></div>
+									<div class="col-12"><label class="form-label" for="programDescription">نبذة عن البرنامج</label><textarea class="form-control" id="programDescription" rows="3" placeholder="اكتب وصفاً مختصراً للبرنامج"></textarea></div>
+									<div class="col-12 d-flex gap-2"><button class="btn btn-oxford" type="submit"><i class="fa-solid fa-floppy-disk ms-2"></i>حفظ البرنامج</button><button class="btn btn-light" type="reset" id="cancelProgramEdit">إلغاء</button></div>
+								</div>
+							</form>
+						</div>
+					</div>
+					<div class="panel">
+						<div class="table-responsive">
+							<table class="table table-hover" id="programTable">
+								<thead><tr><th scope="col">البرنامج</th><th scope="col">الفئة المستهدفة</th><th scope="col">تاريخ البدء</th><th scope="col">الحالة</th><th scope="col">الإجراءات</th></tr></thead>
+								<tbody></tbody>
+							</table>
+						</div>
+						<div id="emptySearch" class="p-4 text-center text-secondary" hidden>لا توجد برامج مطابقة لبحثك.</div>
+					</div>
+				</section>
+
+				<section id="services" class="section-block">
+					<div class="section-heading"><div><h2>خدمات الموقع</h2><p>الخدمات المنشورة حالياً في مدار تك.</p></div><div class="d-flex gap-2"><button class="btn btn-oxford btn-sm" type="button" id="newServiceButton"><i class="fa-solid fa-plus ms-1" aria-hidden="true"></i>خدمة جديدة</button><a class="btn btn-outline-secondary btn-sm" href="../index.html#services">معاينة الخدمات</a></div></div>
+					<div class="collapse mb-3" id="serviceFormPanel">
+						<div class="panel">
+							<div class="panel-header"><h3 id="serviceFormTitle">إضافة خدمة</h3><button class="action-btn" type="button" id="closeServiceForm" aria-label="إغلاق النموذج"><i class="fa-solid fa-xmark"></i></button></div>
+							<form id="serviceForm" class="panel-body">
+								<input id="editingServiceId" type="hidden">
+								<div class="row g-3">
+									<div class="col-md-6"><label class="form-label" for="serviceTitle">اسم الخدمة</label><input class="form-control" id="serviceTitle" required></div>
+									<div class="col-md-6"><label class="form-label" for="serviceIcon">أيقونة الخدمة</label><select class="form-select" id="serviceIcon"><option value="fa-graduation-cap">التدريب والتعليم</option><option value="fa-mug-hot">مساحات العمل</option><option value="fa-chalkboard-user">القاعات</option><option value="fa-users">الأنشطة والمجتمع</option><option value="fa-laptop-code">التقنية</option><option value="fa-lightbulb">الأفكار والابتكار</option></select></div>
+									<div class="col-12"><label class="form-label" for="serviceDescription">وصف الخدمة</label><textarea class="form-control" id="serviceDescription" rows="3" required></textarea></div>
+									<div class="col-12 d-flex gap-2"><button class="btn btn-oxford" type="submit"><i class="fa-solid fa-floppy-disk ms-2"></i>حفظ الخدمة</button><button class="btn btn-light" type="reset">إلغاء</button></div>
+								</div>
+							</form>
+						</div>
+					</div>
+					<div class="service-grid" id="serviceList"></div>
+				</section>
+
+				<section id="customSections" class="section-block">
+					<div class="section-heading"><div><h2>أقسام مخصصة</h2><p>إضافة أقسام مرنة للصفحة الرئيسية مع إمكانية إخفائها.</p></div><button class="btn btn-oxford btn-sm" type="button" id="newSectionButton"><i class="fa-solid fa-plus ms-1" aria-hidden="true"></i>قسم جديد</button></div>
+					<div class="collapse mb-3" id="customSectionFormPanel">
+						<div class="panel">
+							<div class="panel-header"><h3 id="customSectionFormTitle">إضافة قسم</h3><button class="action-btn" type="button" id="closeCustomSectionForm" aria-label="إغلاق النموذج"><i class="fa-solid fa-xmark"></i></button></div>
+							<form id="customSectionForm" class="panel-body">
+								<input id="editingCustomSectionId" type="hidden">
+								<div class="row g-3">
+									<div class="col-12"><label class="form-label" for="customSectionTitle">عنوان القسم</label><input class="form-control" id="customSectionTitle" required></div>
+									<div class="col-12"><label class="form-label" for="customSectionDescription">وصف القسم</label><textarea class="form-control" id="customSectionDescription" rows="3" required></textarea></div>
+									<div class="col-md-6"><label class="form-label" for="customSectionButtonText">نص الزر (اختياري)</label><input class="form-control" id="customSectionButtonText"></div>
+									<div class="col-md-6"><label class="form-label" for="customSectionButtonHref">رابط الزر (اختياري)</label><input class="form-control" id="customSectionButtonHref" placeholder="#contact"></div>
+									<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="customSectionVisible" checked><label class="form-check-label" for="customSectionVisible">إظهار القسم على الصفحة الرئيسية</label></div></div>
+									<div class="col-12 d-flex gap-2"><button class="btn btn-oxford" type="submit"><i class="fa-solid fa-floppy-disk ms-2"></i>حفظ القسم</button><button class="btn btn-light" type="reset">إلغاء</button></div>
+								</div>
+							</form>
+						</div>
+					</div>
+					<div class="content-list" id="customSectionList"></div>
+				</section>
+
+				<section id="messages" class="section-block">
+					<div class="section-heading"><div><h2>رسائل التواصل</h2><p>أحدث الاستفسارات الواردة من زوار الموقع.</p></div><span class="badge rounded-pill text-bg-warning">4 رسائل جديدة</span></div>
+					<div class="panel">
+						<div class="table-responsive">
+							<table class="table table-hover">
+								<thead><tr><th scope="col">الاسم</th><th scope="col">موضوع الرسالة</th><th scope="col">تاريخ الاستلام</th><th scope="col">الحالة</th><th scope="col">إجراء</th></tr></thead>
+								<tbody>
+									<tr><td class="message-sender">سارة أحمد</td><td><span class="message-preview">استفسار عن التسجيل في برنامج تطوير واجهات المواقع</span></td><td>اليوم، 10:42 ص</td><td><span class="status status-soon">جديدة</span></td><td><a class="action-btn" href="mailto:info@madartech.ps?subject=%D8%B1%D8%AF%20%D9%85%D8%AF%D8%A7%D8%B1%20%D8%AA%D9%83" aria-label="الرد على سارة أحمد"><i class="fa-solid fa-reply"></i></a></td></tr>
+									<tr><td class="message-sender">محمد خالد</td><td><span class="message-preview">طلب معلومات عن حجز مساحة العمل المشتركة</span></td><td>اليوم، 08:15 ص</td><td><span class="status status-soon">جديدة</span></td><td><a class="action-btn" href="mailto:info@madartech.ps?subject=%D8%B1%D8%AF%20%D9%85%D8%AF%D8%A7%D8%B1%20%D8%AA%D9%83" aria-label="الرد على محمد خالد"><i class="fa-solid fa-reply"></i></a></td></tr>
+									<tr><td class="message-sender">ليان يوسف</td><td><span class="message-preview">استفسار عن مواعيد القاعات التدريبية</span></td><td>أمس، 04:30 م</td><td><span class="status status-active">تمت القراءة</span></td><td><a class="action-btn" href="mailto:info@madartech.ps?subject=%D8%B1%D8%AF%20%D9%85%D8%AF%D8%A7%D8%B1%20%D8%AA%D9%83" aria-label="الرد على ليان يوسف"><i class="fa-solid fa-reply"></i></a></td></tr>
+								</tbody>
+							</table>
+						</div>
+					</div>
+				</section>
+
+				<section id="settings" class="section-block">
+					<div class="section-heading"><div><h2>إعدادات الموقع</h2><p>معلومات التواصل وحالة استقبال الطلبات.</p></div></div>
+					<form id="settingsForm" class="settings-grid">
+						<div class="panel"><div class="panel-header"><h3>معلومات التواصل</h3></div><div class="panel-body">
+							<div class="mb-3"><label class="form-label" for="siteEmail">البريد الإلكتروني</label><input class="form-control" id="siteEmail" type="email" value="info@madartech.ps"></div>
+							<div class="mb-3"><label class="form-label" for="sitePhone">رقم الهاتف</label><input class="form-control" id="sitePhone" type="tel" placeholder="+970599000000"></div>
+							<div><label class="form-label" for="siteAddress">العنوان</label><input class="form-control" id="siteAddress" value="خانيونس - بجانب المحكمة الشرعية"></div>
+						</div></div>
+						<div class="panel"><div class="panel-header"><h3>تفضيلات الموقع</h3></div><div class="panel-body">
+							<div class="settings-toggle"><div><strong>استقبال طلبات التسجيل</strong><small>السماح للزوار بالتقديم على البرامج</small></div><div class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" id="acceptApplications" checked aria-label="استقبال طلبات التسجيل"></div></div>
+							<div class="settings-toggle"><div><strong>إظهار البرامج القادمة</strong><small>عرض البرامج التي يبدأ التسجيل فيها قريباً</small></div><div class="form-check form-switch m-0"><input class="form-check-input" type="checkbox" role="switch" id="showUpcoming" checked aria-label="إظهار البرامج القادمة"></div></div>
+							<div class="d-flex flex-wrap gap-2 mt-3"><button class="btn btn-oxford" type="submit"><i class="fa-solid fa-floppy-disk ms-2"></i>حفظ الإعدادات</button><button class="btn btn-outline-danger" id="resetSiteContent" type="button"><i class="fa-solid fa-rotate-right ms-2"></i>إعادة ضبط الافتراضي</button></div>
+						</div></div>
+					</form>
+				</section>
+				<footer>مدار تك © <span id="currentYear"></span> · لوحة إدارة الموقع</footer>
+			</main>
+		</div>
+	</div>
+
+	<div class="offcanvas offcanvas-end" tabindex="-1" id="mobileSidebar" aria-labelledby="mobileSidebarLabel">
+		<div class="offcanvas-header" style="background:var(--oxford);color:white">
+			<a class="brand border-0 p-0" href="../index.html"><img src="../images/logo.png" alt=""><span class="brand-name">مدار تك<span>لوحة إدارة الموقع</span></span></a>
+			<button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="إغلاق القائمة"></button>
+		</div>
+		<div class="offcanvas-body p-0" style="background:var(--oxford)">
+			<nav class="side-nav p-3" aria-label="القائمة الرئيسية">
+				<a class="side-link active" href="#overview"><i class="fa-solid fa-grid-2"></i>نظرة عامة</a>
+				<a class="side-link" href="#homeContent"><i class="fa-solid fa-pen-to-square"></i>محتوى الواجهة</a>
+				<a class="side-link" href="#programs"><i class="fa-solid fa-graduation-cap"></i>البرامج التدريبية</a>
+				<a class="side-link" href="#services"><i class="fa-solid fa-layer-group"></i>الخدمات</a>
+				<a class="side-link" href="#customSections"><i class="fa-solid fa-square-plus"></i>أقسام مخصصة</a>
+				<a class="side-link" href="#messages"><i class="fa-regular fa-envelope"></i>الرسائل</a>
+				<a class="side-link" href="#settings"><i class="fa-solid fa-sliders"></i>إعدادات الموقع</a>
+				<a class="side-link" href="../index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i>العودة للموقع الرئيسي</a>
+			</nav>
+		</div>
+	</div>
+
+	<div class="toast-container position-fixed bottom-0 start-0 p-3">
+		<div id="dashboardToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+			<div class="toast-header"><strong class="me-auto">مدار تك</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="إغلاق"></button></div>
+			<div class="toast-body" id="toastMessage">تم الحفظ بنجاح.</div>
+		</div>
+	</div>
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="../site-content.js"></script>
+	<script src="dashboard.js"></script>
+</body>
+</html>
